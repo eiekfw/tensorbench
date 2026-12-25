@@ -1,0 +1,135 @@
+1
+00:00:00,400 --> 00:00:02,521
+Under Bittensor's Dynamic TAO upgrade,
+
+2
+00:00:02,521 --> 00:00:05,368
+every subnet runs a live constant-product AMM pool,
+
+3
+00:00:05,368 --> 00:00:09,387
+a moving-price emission controller, and Yuma3 consensus hyperparameters.
+
+4
+00:00:09,387 --> 00:00:13,351
+Yet builders still lack a pre-flight workbench to stress-test liquidity
+
+5
+00:00:13,351 --> 00:00:16,421
+shocks or audit live configs before capital is at risk.
+
+6
+00:00:16,421 --> 00:00:17,370
+Meet TensorBench.
+
+7
+00:00:17,820 --> 00:00:21,314
+TensorBench connects directly to public OpenTensor Subtensor
+
+8
+00:00:21,314 --> 00:00:23,411
+RPC nodes with zero mock chain data.
+
+9
+00:00:23,411 --> 00:00:29,235
+We are streaming live Finney Mainnet telemetry across more than one hundred forty active dTAO pools,
+
+10
+00:00:29,235 --> 00:00:32,322
+including SN1 Apex and SN44 Autonomy—and switching to
+
+11
+00:00:32,322 --> 00:00:35,700
+Finney Testnet re-hydrates real on-chain pools in seconds.
+
+12
+00:00:36,150 --> 00:00:40,180
+Selecting SN44 forks its live reserves into an isolated Sandbox Fork.
+
+13
+00:00:40,180 --> 00:00:44,735
+Simulating a 1,500 TAO unstake shock computes exact constant-product slippage,
+
+14
+00:00:44,735 --> 00:00:47,071
+spot impact, equilibrium emission drift,
+
+15
+00:00:47,071 --> 00:00:50,166
+and a twenty-four tempo SubnetMovingPrice convergence
+
+16
+00:00:50,166 --> 00:00:52,911
+curve alongside the full liquidity depth cliff.
+
+17
+00:00:52,911 --> 00:00:53,378
+Below,
+
+18
+00:00:53,378 --> 00:00:57,700
+the two-hop migration calculator models cross-subnet rebalancing friction.
+
+19
+00:00:58,150 --> 00:00:59,944
+In the Yuma3 and Liquid Alpha lab,
+
+20
+00:00:59,944 --> 00:01:03,479
+TensorBench loads the subnet's real Commit-Reveal and alpha bounds.
+
+21
+00:01:03,479 --> 00:01:08,017
+Activating Simulate Hardened Preset demonstrates how pairing Commit-Reveal with Liquid
+
+22
+00:01:08,017 --> 00:01:13,030
+Alpha suppresses lagging weight-copying validators and restores dividends to honest evaluators.
+
+23
+00:01:13,480 --> 00:01:13,930
+Next,
+
+24
+00:01:13,930 --> 00:01:18,096
+our deterministic twelve-rule linter audits live on-chain hyperparameters,
+
+25
+00:01:18,096 --> 00:01:20,573
+flagging weight-copying risk, pool thinness,
+
+26
+00:01:20,573 --> 00:01:24,007
+and immunity-to-tempo mismatches with copy-ready btcli fixes.
+
+27
+00:01:24,007 --> 00:01:27,160
+Below, teams can diff any two live subnets side-by-side.
+
+28
+00:01:27,610 --> 00:01:33,004
+For instant adoption, TensorBench exports subnet-spec YAML, btcli scripts,
+
+29
+00:01:33,004 --> 00:01:36,576
+Python SDK monitors, TypeScript Polkadot queries,
+
+30
+00:01:36,576 --> 00:01:41,096
+and Solidity precompiles—plus a live SS58 to Frontier EVM H160
+
+31
+00:01:41,096 --> 00:01:45,470
+converter and a zero-auth JSON REST API for CI/CD pipelines.
+
+32
+00:01:45,920 --> 00:01:49,051
+Live Subtensor state, deterministic economic forensics,
+
+33
+00:01:49,051 --> 00:01:52,182
+and instant verified configs—TensorBench is open-source
+
+34
+00:01:52,182 --> 00:01:54,800
+infrastructure built for Bittensor's dTAO era.
