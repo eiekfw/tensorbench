@@ -3,6 +3,7 @@ import { fetchLiveSubtensorData, normalizeNetworkParam } from '@/lib/subtensor-c
 import { runSubnetAudit } from '@/lib/linter-engine';
 
 export const dynamic = 'force-dynamic';
+export const maxDuration = 60;
 
 export async function GET(
   request: NextRequest,
