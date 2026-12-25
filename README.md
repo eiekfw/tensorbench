@@ -1,6 +1,7 @@
 # TensorBench — Live Bittensor dTAO Forensics, Hyperparameter Linter & Subnet Fork Workbench
 
 > **2026 Bittensor Global Hackathon · Track 2: Developer Tools & Infrastructure**  
+> **Live Demo**: [https://tensorbench.vercel.app](https://tensorbench.vercel.app) · **Demo Video**: [https://youtu.be/PDLBzjXbF0I](https://youtu.be/PDLBzjXbF0I)  
 > Built for subnet owners, incubators, validators, and protocol engineers navigating Bittensor Dynamic TAO (dTAO), Yuma Consensus v3, and Subtensor EVM.
 
 ## What TensorBench Does
